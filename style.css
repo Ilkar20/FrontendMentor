@@ -1,0 +1,55 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: hsl(212, 45%, 89%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 1rem;
+}
+
+.desktop-frame {
+  width: 1440px;
+  max-width: 100%;    
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: hsl(212, 45%, 89%);
+  margin: 0 auto;
+}
+
+.card {
+  background: hsl(0, 0%, 100%);
+  border-radius: 20px;
+  max-width: 230px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+}
+
+.card h1 {
+  font-size: 15px;
+  color: hsl(218, 44%, 22%);
+  margin-bottom: 0.75rem;
+}
+
+.card p {
+  font-size: 12px;
+  color: hsl(220, 15%, 55%);
+  margin-bottom: 1rem;
+}
+
